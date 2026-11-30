@@ -1,6 +1,6 @@
 # Closing-Loop-Report — 2026-11-30
 
-Stand: 2026-11-30T15:00:38 · automatisch erzeugt (deterministisch, ohne Claude).
+Stand: 2026-11-30T22:00:30 · automatisch erzeugt (deterministisch, ohne Claude).
 Narrative Hermes-Analyse: siehe Abschnitt unten.
 
 ## Trefferbilanz (Headline-Prognose)
@@ -1131,7 +1131,7 @@ _Inverse-LogLoss-Empfehlung, geshrunken (alpha=0.86). Markt/Books/Kalshi korreli
 
 ## Parameter-Tuning (ELO_PER_GOAL)
 
-- Status `prior` (n=0): n=0 < 20: kein Live-Tuning, nur aktuelle Config berichten.
+- Status `diagnostic` (n=92): Vorschlag, keine Auto-Uebernahme. Headline ist Walk-forward-RPS; In-sample und Live-rho-Grid sind nur Diagnose.
 
 ## Automatische Flags
 
