@@ -59,7 +59,7 @@ n=92 | Diagnose ab n>=20 | Uebernahme erst ab n>=50
 
 ## Input-Audit
 
-- snapshots: `666`
+- snapshots: `667`
 - resolved: `93`
 - entries: `530`
 - missing_model_inputs: `126`
