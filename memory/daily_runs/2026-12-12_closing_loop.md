@@ -1,7 +1,7 @@
 # Closing-Loop-Report — 2026-12-12
 
-Stand: 2026-12-12T08:00:22 · automatisch erzeugt (deterministisch, ohne Claude).
-Narrative Hermes-Analyse: auf Anfrage.
+Stand: 2026-12-12T15:00:34 · automatisch erzeugt (deterministisch, ohne Claude).
+Narrative Hermes-Analyse: siehe Abschnitt unten.
 
 ## Trefferbilanz (Headline-Prognose)
 
