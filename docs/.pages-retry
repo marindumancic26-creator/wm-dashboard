@@ -1,6 +1,6 @@
-retry_at=2027-01-01T00:06:54.8203032+01:00
-source_head=28183d5
+retry_at=2027-01-02T00:40:43.4911648+01:00
+source_head=11e236e
 status=stale
-local_generated_at=2027-01-01T00:05:54
-remote_generated_at=2026-12-31T22:00:49
+local_generated_at=2027-01-02T00:40:17
+remote_generated_at=2027-01-01T15:00:23
 attempt=1
